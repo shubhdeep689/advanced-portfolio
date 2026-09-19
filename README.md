@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shubhdeep - Personal Portfolio Website
 
 An ultra-modern, high-performance personal developer portfolio built with advanced gradient elements and modern UI micro-interactions inspired by **21st.dev** and **Aceternity UI**.
@@ -95,3 +96,7 @@ If you want to serve this through Django:
 - Place `index.html` in your Django app's `templates/` directory.
 - Move `css/` and `js/` into your `static/` directory and use `{% static 'css/style.css' %}` and `{% static 'js/app.js' %}`.
 
+=======
+# advanced-portfolio
+advance portfio with php and my sql
+>>>>>>> 12b59c1ebd14ca4e0d90aeb0500118c93638db98
