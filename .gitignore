@@ -1,0 +1,23 @@
+# VS Code
+.vscode/
+
+# XAMPP / local files
+*.log
+
+# Environment / secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Temporary files
+*.tmp
+*.temp
+
+# PHP local configuration
+config.local.php
