@@ -48,10 +48,10 @@
           <?php endforeach; ?>
 
           <a
-            href="/portfolio/admin/login.php"
+            href="http://localhost/portfolio/fun/index.php"
             class="inline-flex items-center justify-center rounded-xl border border-red-500/35 bg-red-500/10 p-2.5 text-red-300 shadow-[0_0_25px_rgba(239,68,68,0.12)] transition-all hover:-translate-y-0.5 hover:border-red-400 hover:bg-red-500/20 hover:text-red-200"
-            aria-label="Private access request"
-            title="Private access request"
+            aria-label="Open Fun Space"
+            title="Open Fun Space"
           >
             <i data-lucide="shield-alert" class="h-4 w-4"></i>
           </a>
