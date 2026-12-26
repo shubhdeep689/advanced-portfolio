@@ -49,6 +49,7 @@ $currentPagePath = strtolower((string) ($_SERVER['PHP_SELF'] ?? ''));
                 $navItems = [
                     ['label' => 'Dashboard', 'url' => '/portfolio/admin/dashboard.php', 'patterns' => ['/portfolio/admin/dashboard.php']],
                     ['label' => 'Projects', 'url' => '/portfolio/admin/projects/', 'patterns' => ['/portfolio/admin/projects/', '/portfolio/admin/projects/index.php', '/portfolio/admin/projects/add.php', '/portfolio/admin/projects/edit.php']],
+                    ['label' => 'Fun Space Games', 'url' => '/portfolio/admin/fun-games/', 'patterns' => ['/portfolio/admin/fun-games/']],
                     ['label' => 'Skills', 'url' => '/portfolio/admin/skills/', 'patterns' => ['/portfolio/admin/skills/', '/portfolio/admin/skills/index.php', '/portfolio/admin/skills/add.php', '/portfolio/admin/skills/edit.php']],
                     ['label' => 'Offerings', 'url' => '/portfolio/admin/offerings/', 'patterns' => ['/portfolio/admin/offerings/', '/portfolio/admin/offerings/index.php', '/portfolio/admin/offerings/add.php', '/portfolio/admin/offerings/edit.php']],
                     ['label' => 'Education', 'url' => '/portfolio/admin/education/', 'patterns' => ['/portfolio/admin/education/', '/portfolio/admin/education/index.php', '/portfolio/admin/education/add.php', '/portfolio/admin/education/edit.php']],

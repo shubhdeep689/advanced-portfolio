@@ -48,12 +48,13 @@
           <?php endforeach; ?>
 
           <a
-            href="http://localhost/portfolio/fun/index.php"
-            class="inline-flex items-center justify-center rounded-xl border border-red-500/35 bg-red-500/10 p-2.5 text-red-300 shadow-[0_0_25px_rgba(239,68,68,0.12)] transition-all hover:-translate-y-0.5 hover:border-red-400 hover:bg-red-500/20 hover:text-red-200"
+            href="/portfolio/fun/index.php"
+            class="inline-flex items-center gap-2 rounded-xl border border-cyan-500/25 bg-cyan-500/10 px-3 py-2 text-cyan-300 transition-all hover:-translate-y-0.5 hover:border-cyan-400/50 hover:bg-cyan-500/15 hover:text-cyan-200"
             aria-label="Open Fun Space"
             title="Open Fun Space"
           >
-            <i data-lucide="shield-alert" class="h-4 w-4"></i>
+            <i data-lucide="gamepad-2" class="h-4 w-4"></i>
+            <span>Fun Space</span>
           </a>
         </div>
       </div>

@@ -2,6 +2,7 @@
 
 require_once __DIR__ . '/includes/auth.php';
 require_once __DIR__ . '/../includes/db.php';
+require_once __DIR__ . '/../fun/includes/game-store.php';
 
 function getCount($conn, $table)
 {
@@ -19,6 +20,11 @@ function getCount($conn, $table)
 $projectsCount = getCount($conn, 'projects');
 $skillsCount = getCount($conn, 'skills');
 $offeringsCount = getCount($conn, 'offerings');
+$funGamesCountResult = $conn->query('SELECT COUNT(*) AS total FROM fun_games');
+if (!$funGamesCountResult) {
+    throw new RuntimeException('Could not count Fun Space games: ' . $conn->error);
+}
+$funGamesCount = (int) $funGamesCountResult->fetch_assoc()['total'];
 
 ?>
 
@@ -94,7 +100,7 @@ $offeringsCount = getCount($conn, 'offerings');
 
         <!-- STATS -->
 
-        <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-5">
 
             <!-- PROJECTS -->
 
@@ -128,7 +134,6 @@ $offeringsCount = getCount($conn, 'offerings');
                 </p>
 
             </a>
-
 
             <!-- SKILLS -->
 
@@ -232,6 +237,19 @@ $offeringsCount = getCount($conn, 'offerings');
 
             </a>
 
+            <a
+                href="fun-games/"
+                class="group rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition duration-300 hover:-translate-y-1 hover:border-fuchsia-400/30 hover:bg-white/[0.05]"
+            >
+                <div class="flex items-center justify-between">
+                    <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-fuchsia-400/10 text-fuchsia-300">🎮</div>
+                    <span class="text-xs text-slate-600">05</span>
+                </div>
+                <p class="mt-6 text-sm text-slate-400">Fun Space Games</p>
+                <h3 class="mt-1 text-3xl font-bold"><?= $funGamesCount ?></h3>
+                <p class="mt-2 text-xs text-slate-500">Add, edit, feature, or remove games</p>
+            </a>
+
         </div>
 
 
@@ -299,6 +317,14 @@ $offeringsCount = getCount($conn, 'offerings');
                         Add a new service you provide.
                     </p>
 
+                </a>
+
+                <a
+                    href="fun-games/add.php"
+                    class="rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition hover:border-fuchsia-400/30 hover:bg-fuchsia-400/5"
+                >
+                    <p class="font-semibold">+ Add Fun Space Game</p>
+                    <p class="mt-2 text-xs text-slate-500">List a game and choose its home page highlights.</p>
                 </a>
 
             </div>

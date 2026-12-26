@@ -5,6 +5,6 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 if (!isset($_SESSION['admin_id'])) {
-    header("Location: /admin/login.php");
+    header("Location: /portfolio/admin/login.php");
     exit;
 }

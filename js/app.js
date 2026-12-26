@@ -1106,15 +1106,28 @@ loadGitHubData();
   const mobileNav = document.getElementById('mobile-nav');
 
   if (mobileMenuBtn && mobileNav) {
+    const setMobileNavOpen = isOpen => {
+      mobileNav.classList.toggle('hidden', !isOpen);
+      mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+      mobileMenuBtn.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+    };
+
     mobileMenuBtn.addEventListener('click', () => {
-      mobileNav.classList.toggle('hidden');
+      setMobileNavOpen(mobileNav.classList.contains('hidden'));
       if (window.portfolioSound) {
         window.portfolioSound.playClick(500, 0.03);
       }
     });
 
     mobileNav.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => mobileNav.classList.add('hidden'));
+      link.addEventListener('click', () => setMobileNavOpen(false));
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !mobileNav.classList.contains('hidden')) {
+        setMobileNavOpen(false);
+        mobileMenuBtn.focus();
+      }
     });
   }
 
